@@ -1,0 +1,6 @@
+title,publish_time,journal,source_x,year,title_clean,title_wordcount
+COVID-19 and community spread,2020-03-15,Journal A,medrxiv,2020,COVID-19 and community spread,4
+Treatment strategies for coronavirus,2020-06-01,Journal B,pmc,2020,Treatment strategies for coronavirus,4
+Epidemiology of SARS-CoV-2 in urban centers,2021-01-05,Journal A,pmc,2021,Epidemiology of SARS-CoV-2 in urban centers,6
+Vaccines and immune response to COVID-19,2020-11-20,Journal C,pmc,2020,Vaccines and immune response to COVID-19,6
+Clinical outcomes in infected patients,2021-05-12,,biorxiv,2021,Clinical outcomes in infected patients,5
